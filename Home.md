@@ -14,7 +14,7 @@ Welcome to the StockBot wiki!
 - console output of everything important (with timestamps)
 
 ### StockBot_1.1.0
-- separate classes for each shop
+- separated classes for each shop
    - login during initialization (when the shop-object(browser) is initialized)
    - check(browser, link, maxPrice)-method to check different links
    - loop stays in the main-method
