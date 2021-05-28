@@ -1,4 +1,3 @@
-# Version History
 ### StockBot_0.1.0
 - opens Firefox
 - leads the user through the login process to prevent time loss when a product is available
