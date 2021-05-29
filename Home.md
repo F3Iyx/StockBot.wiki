@@ -1,2 +1,3 @@
 Welcome to the StockBot wiki!
-[Version History](g)
+
+[Version History](https://github.com/F3Iyx/StockBot/wiki/Version-History)
