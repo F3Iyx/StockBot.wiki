@@ -24,4 +24,5 @@
 ### StockBot_1.1.1(dev)
 - optional sleeptime and therefore lower activity (to prevent high cpu usage)
 - it figures out which OS you're running and therefore opens the correct version of geckodriver.
+- improved performance due to a better sound function
 - bugfixes
