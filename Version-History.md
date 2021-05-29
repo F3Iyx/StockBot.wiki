@@ -9,7 +9,7 @@
 - features a set maximum price as well as product count
 - console output of everything important (with timestamps)
 
-### StockBot_1.1.0
+### StockBot_0.1.1
 - separated classes for each shop
    - login during initialization (when the shop-object(browser) is initialized)
    - check(browser, link, maxPrice)-method to check different links
@@ -21,8 +21,9 @@
 - colored console output
 - bugfixes & improved structure
 
-### StockBot_1.1.1(dev)
+### StockBot_1.1.0(release)
 - optional sleeptime and therefore lower activity (to prevent high cpu usage)
-- it figures out which OS you're running and therefore opens the correct version of geckodriver.
+- it figures out which OS you're running and therefore runs the correct OS-specific functions
 - improved performance due to a better sound function
+- runStockBot.exe included to be run on every windows machine
 - bugfixes
