@@ -25,5 +25,5 @@
 - optional sleeptime and therefore lower activity (to prevent high cpu usage)
 - it figures out which OS you're running and therefore runs the correct OS-specific functions
 - improved performance due to a better sound function
-- runStockBot.exe included to be run on every windows machine
+- runStockBot.exe included to be run on every Windows machine
 - bugfixes
